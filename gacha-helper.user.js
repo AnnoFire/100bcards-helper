@@ -1,13 +1,16 @@
 // ==UserScript==
 // @name         1000亿分之一 · 自动领奖开包助手
 // @namespace    urn:100bcards:auto-helper
-// @version      1.2.3
+// @version      1.3.0
 // @description  自动领取升级宝箱与市场奖励（免费名人包/基础包/货架卡包），并持续开启所有种类的卡包（含名人包、国别包、时代包、主题包、前世/同名包）
 // @match        https://100bcards.com/*
 // @match        http://100bcards.com/*
 // @match        https://www.100bcards.com/*
 // @grant        none
 // @run-at       document-idle
+// @homepageURL  https://github.com/AnnoFire/-----
+// @downloadURL  https://raw.githubusercontent.com/AnnoFire/-----/main/gacha-helper.user.js
+// @updateURL    https://raw.githubusercontent.com/AnnoFire/-----/main/gacha-helper.user.js
 // @noframes
 // ==/UserScript==
 

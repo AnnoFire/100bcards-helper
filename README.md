@@ -14,11 +14,17 @@
 
 ## 安装
 
+- **一键安装（GitHub）**：<https://raw.githubusercontent.com/AnnoFire/-----/main/gacha-helper.user.js>
+- **国内网络打不开 raw？用 jsDelivr 镜像**：<https://cdn.jsdelivr.net/gh/AnnoFire/-----@main/gacha-helper.user.js>
+
+步骤：
+
 1. 先装一个用户脚本管理器：
    - Chrome / Edge / Firefox：[Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/)
    - Safari（macOS / iOS）：App Store 的 **Userscripts**
-2. 打开本仓库的 [`gacha-helper.user.js`](./gacha-helper.user.js)，管理器会弹出安装页，点「安装」。
-   - 也可以：管理器面板 → 实用工具 → 从文件导入，选这个 `.js`。
+   - 安卓：X浏览器自带脚本管理，或 Firefox + Tampermonkey
+2. 打开上面任意一个链接，管理器会弹出安装页，点「安装」。
+   - 也可以：下载本仓库的 [`gacha-helper.user.js`](./gacha-helper.user.js)，在管理器面板「实用工具 → 从文件导入」。
 3. 打开 <https://100bcards.com/>，右下角出现「抽卡助手」面板即成功。
 
 > 站点在部分网络下需要代理才能访问。浏览器走系统代理即可，和脚本无关。
@@ -69,14 +75,16 @@
 
 ## 更新
 
-改完脚本后，把头部的 `@version` 加一，再 push。
-
-想让自己和其他人能在管理器里「检查更新」到新版本，在脚本头部加两行（地址换成你自己的 raw 地址）：
+脚本头部已经写好自动更新地址：
 
 ```js
-// @downloadURL https://raw.githubusercontent.com/<用户名>/<仓库名>/main/gacha-helper.user.js
-// @updateURL   https://raw.githubusercontent.com/<用户名>/<仓库名>/main/gacha-helper.user.js
+// @downloadURL https://raw.githubusercontent.com/AnnoFire/-----/main/gacha-helper.user.js
+// @updateURL   https://raw.githubusercontent.com/AnnoFire/-----/main/gacha-helper.user.js
 ```
+
+以后改完脚本，把 `@version` 加一、push 就行；装过的人在管理器里点「检查更新」就能升级（Tampermonkey 默认也会定期自动检查）。
+
+> raw.githubusercontent.com 在部分网络下打不开，会导致更新检查失败，但已安装的脚本照常运行；安装时可以用上面的 jsDelivr 镜像。
 
 ## 免责
 
