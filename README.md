@@ -54,12 +54,14 @@
 
 ## 手机上用
 
-面板在手机上默认缩成右下角的小胶囊，点开才是完整面板；输入框 16px，避免 iOS 聚焦时自动放大页面。
+**详细图文步骤见 [MOBILE.md](./MOBILE.md)**（安卓 X浏览器 / Firefox + Tampermonkey / iPhone Userscripts 三套完整教程）。
 
-- **iPhone / iPad**：Safari 装 App Store 的 **Userscripts** → 设置 → Safari → 扩展 → 允许访问 `100bcards.com` → 在 App 里导入本脚本。
-- **Android**：Firefox 装 Tampermonkey；或 Kiwi / Edge Canary 这类支持扩展的浏览器。
+简要版：
 
-注意：切到别的 App 或锁屏，系统会冻结页面，脚本随之暂停，切回来自动继续；iOS 的 Safari 会在站点 7 天不访问后清掉本地存储，游戏的存档就在里面，建议定期在游戏内备份。
+- **安卓**：推荐 X浏览器（自带脚本管理，打开脚本链接直接装）；或 Firefox + Tampermonkey。Chrome 安卓版不支持。
+- **iPhone / iPad**：Safari 装 App Store 的 **Userscripts**，在设置里允许扩展访问 `100bcards.com`，Safari 打开脚本链接后点「AA → Userscripts」安装。
+- 面板在手机上默认缩成右下角小胶囊，点开才是完整面板。
+- 切到别的 App 或锁屏，系统会冻结页面，脚本随之暂停，切回来自动继续；iOS 的 Safari 会在站点 7 天不访问后清掉本地存储（游戏存档），建议定期在游戏内备份。
 
 ## 常见问题
 
