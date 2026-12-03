@@ -1,0 +1,13 @@
+# 本地开发 / 可选分发产物（不提交）
+_dev/
+
+# 构建输出
+dist/
+
+# 调研资料与测试
+_research/
+
+# 杂物
+*.log
+Thumbs.db
+.DS_Store
